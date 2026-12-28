@@ -1,0 +1,12 @@
+pandas>=2,<3
+numpy<2
+scikit-learn>=1.4,<2
+xgboost>=2,<4
+joblib
+streamlit
+torch>=2.2
+transformers>=4.45,<5
+accelerate>=1,<2
+sentencepiece
+protobuf
+matplotlib
